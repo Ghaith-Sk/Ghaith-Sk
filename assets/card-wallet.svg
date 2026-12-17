@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="320" viewBox="0 0 600 320">
+<rect x="1" y="1" width="598" height="318" rx="14" fill="#0f141b" stroke="#30363d" stroke-width="1.5"/>
+<circle cx="40" cy="48" r="5" fill="#f0883e"/>
+<text x="54" y="54" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="16" fill="#8b949e">Hackathon · Swissquote · 2026</text>
+<g transform="translate(460 28)"><path d="M18,38 L50,8 L82,38 Z" fill="none" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="18" cy="38" r="9" fill="#f0883e"/><circle cx="50" cy="8" r="9" fill="#f0883e"/><circle cx="82" cy="38" r="9" fill="#0f141b" stroke="#8b949e" stroke-width="2"/></g>
+<text x="36" y="136" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-1" fill="#e6edf3">Swissquote Wallet</text>
+<text x="36" y="176" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">Self-custody crypto wallet: Face ID login, gasless</text>
+<text x="36" y="204" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8b949e">USDC, recovery when the phone is lost.</text>
+<line x1="36" y1="234" x2="564" y2="234" stroke="#30363d"/>
+<text x="36" y="278" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f0883e">2 of 3</text><text x="36" y="302" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="15" fill="#8b949e">MPC key shares to sign</text>
+<text x="296" y="278" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f0883e">5</text><text x="296" y="302" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="15" fill="#8b949e">demo acts on live testnets</text>
+</svg>
