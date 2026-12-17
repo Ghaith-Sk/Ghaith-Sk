@@ -32,16 +32,17 @@ LIVE = "#3fb950"        # the "now" dot
 # Timeline. x is 0..1 across the track. line = "edu" | "career" | "side".
 # pos = "above" | "below" places the label (default: career above, side below).
 CAREER_BRANCH_X = 0.21  # where the career line splits off the education line
-SIDE_BRANCH_X = 0.60    # where the projects line splits off
-END_X = 0.93            # where the "now" capsule sits
-SIDE_END_X = 0.885
+SIDE_BRANCH_X = 0.56    # where the projects line splits off
+END_X = 0.95            # where the "now" capsule sits
+SIDE_END_X = 0.915
 STATIONS = [
     dict(line="edu",    x=0.07, pos="above", title="EPFL",            sub="B.Sc. Computer Science · 2022"),
-    dict(line="edu",    x=0.47, pos="below", title="HKUST",           sub="Exchange year · Hong Kong · 2025"),
+    dict(line="edu",    x=0.45, pos="below", title="HKUST",           sub="Exchange year · Hong Kong · 2025"),
     dict(line="career", x=0.33, title="EPFL",               sub="Student assistant · 2023"),
     dict(line="career", x=0.75, title="UNDP · RBAS",        sub="Data analysis intern · 2026"),
-    dict(line="side",   x=0.665, title="Swissquote Wallet", sub="Hackathon · Oct 2026"),
-    dict(line="side",   x=0.845, title="Mario Kart Assist", sub="ML project · 2026"),
+    dict(line="side",   x=0.635, title="Swissquote Wallet", sub="Hackathon · Oct 2026"),
+    dict(line="side",   x=0.765, pos="below2", title="Wall Street & the game", sub="ADA data story · 2026"),
+    dict(line="side",   x=0.895, title="Mario Kart Assist", sub="ML project · 2026"),
 ]
 NOW_LABEL = ("EPFL M.Sc. + UNDP", "now")
 LEGEND = [("career", "career"), ("edu", "education"), ("side", "projects")]
@@ -96,7 +97,7 @@ def dots(w, h, step=22):
 
 # ───────────── hero banner with the metro-map timeline ─────────────
 def hero():
-    W, H = 1200, 560
+    W, H = 1200, 610
     x0, x1 = 70, 1110                     # track extents
     X = lambda f: x0 + f * (x1 - x0)
     y_edu, y_car, y_side = 410, 352, 468
@@ -137,7 +138,11 @@ def hero():
         x, y = X(s["x"]), ys[s["line"]]
         d = f'style="animation-delay:{0.9+i*0.12:.2f}s"'
         p.append(f'<g class="st" {d}><circle cx="{x}" cy="{y}" r="9" fill="{PANEL}" stroke="{TEXT}" stroke-width="3.5"/>')
-        if s.get("pos", "below" if s["line"] == "side" else "above") == "below":
+        pos = s.get("pos", "below" if s["line"] == "side" else "above")
+        if pos == "below2":       # second row, for crowded stretches
+            p.append(f'<line x1="{x}" y1="{y+12}" x2="{x}" y2="{y+70}" stroke="{BORDER}" stroke-width="1.5"/>')
+            ty, sy = y + 94, y + 116
+        elif pos == "below":
             ty, sy = y + 40, y + 62
         else:                     # labels above
             ty, sy = y - 44, y - 22
