@@ -163,7 +163,7 @@ def hero():
         p.append(f'<rect x="{lx}" y="{yy-5}" width="28" height="5" rx="2.5" fill="{c}"/>'
                  f'<text x="{lx+38}" y="{yy+1}" class="mono" font-size="14" fill="{MUTED}">{lab}</text>')
     p.append('</svg>')
-    (OUT / "hero.svg").write_text("\n".join(p))
+    (OUT / "timeline.svg").write_text("\n".join(p))
 
 
 # ───────────────────────────── buttons ─────────────────────────────

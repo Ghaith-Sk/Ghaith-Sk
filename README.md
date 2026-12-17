@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Ghaith Skhiri. Now: M.Sc. Financial Engineering at EPFL and Data Analysis intern at UNDP. Timeline: EPFL B.Sc. Computer Science (2022), EPFL student assistant (2023), HKUST exchange (2025), UNDP (2026), Swissquote Wallet hackathon and Mario Kart Assist (2026).">
+  <img src="assets/timeline.svg" width="100%" alt="Hi, I'm Ghaith Skhiri. Now: M.Sc. Financial Engineering at EPFL and Data Analysis intern at UNDP. Timeline: EPFL B.Sc. Computer Science (2022), EPFL student assistant (2023), HKUST exchange (2025), UNDP (2026), Swissquote Wallet hackathon and Mario Kart Assist (2026).">
 </p>
 
 <p>
@@ -10,7 +10,7 @@
 
 I studied Computer Science at EPFL, with an exchange year at HKUST in Hong Kong, and I'm now doing the M.Sc. in Financial Engineering at EPFL. Alongside it, I'm a Data Analysis and Report Synthesis intern at UNDP's Regional Bureau for Arab States, and a student assistant for EPFL's first-year physics and *Information, calcul, communication* courses.
 
-I like projects where machine learning and data meet a real question: teaching an RL agent to guide blind players through Mario Kart, testing whether big sports events move the stock market, or designing a self-custody wallet a bank could actually ship. Before all this I played basketball for Tunisia's youth national teams.
+I like applying machine learning and data analysis to finance: measuring whether big sports events move trading volume, designing a self-custody wallet a bank could actually ship, and building models that hold up on real, messy data.
 
 ### Selected work
 
