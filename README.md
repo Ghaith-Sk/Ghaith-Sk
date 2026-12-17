@@ -16,7 +16,7 @@ I'm drawn to the questions where finance and machine learning overlap: what the 
 
 <p>
   <a href="https://github.com/epfl-thl2/MLproject2026-Neji-Skhiri-Hafaidhia"><img src="assets/card-mariokart.svg" width="49%" alt="Mario Kart Assist: RL audio guidance for blind players"></a>
-  <a href="https://github.com/Ghaith-Sk/ada-data-story"><img src="assets/card-ada.svg" width="49%" alt="Does Wall Street watch the game? ADA data story"></a>
+  <a href="https://ghaith-sk.github.io/ada-data-story/"><img src="assets/card-ada.svg" width="49%" alt="Does Wall Street watch the game? ADA data story"></a>
   <a href="https://github.com/Ghaith-Sk/SwissquoteHackathon"><img src="assets/card-wallet.svg" width="49%" alt="Swissquote Wallet hackathon prototype"></a>
   <a href="https://github.com/Ghaith-Sk/dermamnist-image-classification"><img src="assets/card-derma.svg" width="49%" alt="DermaMNIST CNN vs MLP classifier"></a>
 </p>
