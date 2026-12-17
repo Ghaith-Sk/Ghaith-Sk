@@ -10,7 +10,7 @@
 
 I studied Computer Science at EPFL, with an exchange year at HKUST in Hong Kong, and I'm now doing the M.Sc. in Financial Engineering at EPFL. Alongside it, I'm a Data Analysis and Report Synthesis intern at UNDP's Regional Bureau for Arab States, and a student assistant for EPFL's first-year physics and *Information, calcul, communication* courses.
 
-I like applying machine learning and data analysis to finance: measuring whether big sports events move trading volume, designing a self-custody wallet a bank could actually ship, and building models that hold up on real, messy data.
+I'm drawn to the questions where finance and machine learning overlap: what the data can really tell us about markets, and how to build models worth trusting.
 
 ### Selected work
 
