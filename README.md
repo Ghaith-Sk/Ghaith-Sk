@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/timeline.svg" width="100%" alt="Hi, I'm Ghaith Skhiri. Now: M.Sc. Financial Engineering at EPFL and Data Analysis intern at UNDP. Timeline: EPFL B.Sc. Computer Science (2022), EPFL student assistant (2023), HKUST exchange (2025), UNDP (2026), Swissquote Wallet hackathon and Mario Kart Assist (2026).">
+  <img src="assets/timeline.svg" width="100%" alt="Hi, I'm Ghaith Skhiri. Now: M.Sc. Financial Engineering at EPFL and Data Analysis intern at UNDP. Timeline: EPFL B.Sc. Computer Science (2022), EPFL student assistant (2023), HKUST exchange (2025), UNDP (2026), Swissquote Wallet hackathon, ADA data story and Mario Kart Assist (2026).">
 </p>
 
 <p>
